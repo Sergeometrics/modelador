@@ -1,0 +1,26 @@
+Package: modelador
+Type: Package
+Title: Interactive Drag-and-Drop Builder for Linear and Generalized
+        Linear Models
+Version: 0.1.0
+Authors@R: c(person("Modelador", "Contributors", role = c("aut", "cre"),
+                    email = "modelador@example.com"))
+Description: A 'shiny' application that builds linear ('lm') and generalized
+    linear ('glm') models, including multinomial models, through a point-and-click
+    interface. Variables are dragged and dropped into response and predictor
+    areas, transformed interactively (log, square, scale, ...), and the resulting
+    models are inspected, automatically optimized with 'step()', compared with
+    residual diagnostics, and exported as reproducible R code.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: base64enc, bslib (>= 0.3.0), ggplot2, graphics, grDevices,
+        htmltools, jsonlite, nnet, readr, readxl, rlang, shiny (>=
+        1.7.0), stats, tibble, tools, utils
+Suggests: GGally, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.2
+NeedsCompilation: no
+Packaged: 2026-12-14 20:50:24 UTC; root
+Author: Modelador Contributors [aut, cre]
+Maintainer: Modelador Contributors <modelador@example.com>

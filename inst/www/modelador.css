@@ -1,0 +1,196 @@
+.modelador-zone {
+  min-height: 96px;
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+  padding: 8px;
+  background: #f8fafc;
+  transition: border-color .15s ease, background .15s ease;
+}
+.modelador-zone.modelador-target {
+  min-height: 120px;
+  background: #ffffff;
+}
+.modelador-palette {
+  max-height: 320px;
+  overflow-y: auto;
+}
+.modelador-registry {
+  max-height: 420px;
+  overflow-y: auto;
+}
+.modelador-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 3px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: #e7f0f7;
+  border: 1px solid #b9d3e6;
+  font-size: 0.86rem;
+  cursor: grab;
+  user-select: none;
+}
+.modelador-item:active { cursor: grabbing; }
+.modelador-item-label { font-weight: 600; }
+.modelador-item-sub { color: #64748b; font-size: 0.74rem; }
+.modelador-item-model { background: #fdf2e9; border-color: #f0c9a4; }
+.modelador-item-actions { display: inline-flex; gap: 3px; }
+.modelador-mini-btn {
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  padding: 0 5px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.modelador-mini-btn:hover { background: #eef2f7; }
+.modelador-zones { display: flex; gap: 14px; }
+.modelador-zone-col { flex: 1 1 0; }
+.modelador-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0;
+}
+.modelador-metric {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 8px 14px;
+  min-width: 120px;
+  background: #fbfdff;
+}
+.modelador-metric-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: .04em; color: #64748b; }
+.modelador-metric-value { font-size: 1.15rem; font-weight: 700; }
+.modelador-metric-note { font-size: 0.72rem; color: #64748b; }
+.modelador-table { width: 100%; font-size: 0.88rem; border-collapse: collapse; }
+.modelador-table th {
+  text-align: left;
+  border-bottom: 2px solid #e2e8f0;
+  padding: 4px 8px;
+  white-space: nowrap;
+}
+.modelador-table td { border-bottom: 1px solid #f1f5f9; padding: 4px 8px; }
+.modelador-table tr:hover td { background: #f8fafc; }
+.modelador-code {
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  overflow-x: auto;
+  font-size: 0.9rem;
+}
+.navbar .nav-underline .nav-link.active,
+.navbar .nav-underline .nav-link.active:hover,
+.navbar .nav-underline .nav-link.active:focus {
+  color: #ffffff !important;
+}
+/* The navbar keeps the same colour whatever the version of bslib: some of
+   them render it as an "inverse" navbar with another background. */
+.navbar.navbar-inverse {
+  --bslib-navbar-inverse-bg: #2c7fb8;
+}
+.modelador-code pre { margin: 0; }
+.modelador-code code {
+  color: #e2e8f0;
+  background-color: transparent;
+  padding: 0;
+  font-size: inherit;
+}
+.modelador-formula {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.92rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+  min-height: 38px;
+}
+.modelador-empty { color: #64748b; padding: 14px 4px; }
+.modelador-hint { color: #64748b; font-size: 0.82rem; }
+.modelador-meta-row { font-size: 0.86rem; margin-top: 4px; }
+.modelador-alert { border-radius: 8px; padding: 9px 12px; margin: 10px 0; font-size: 0.86rem; }
+.modelador-alert-info { background: #eef6ff; border: 1px solid #c7ddfa; }
+.modelador-alert-warning { background: #fff8e6; border: 1px solid #f3dfae; }
+.modelador-alert-error { background: #fdeeee; border: 1px solid #f3c2c2; }
+.modelador-alert-success { background: #eafaf3; border: 1px solid #b9e6d3; }
+.modelador-warnings { background: #fff8e6; border: 1px solid #f3dfae; border-radius: 8px; padding: 8px 12px; font-size: 0.84rem; }
+.modelador-actions { display: flex; gap: 8px; margin-top: 8px; }
+.modelador-menu {
+  position: fixed;
+  z-index: 1080;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .18);
+  padding: 4px;
+  min-width: 190px;
+}
+.modelador-menu-title { font-size: 0.74rem; text-transform: uppercase; color: #64748b; padding: 4px 8px; }
+.modelador-menu-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  cursor: pointer;
+}
+.modelador-menu-item:hover { background: #eef2f7; }
+.modelador-menu-danger { color: #b91c1c; }
+.modelador-toast {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  z-index: 1090;
+}
+.modelador-diagnostics { margin-bottom: 10px; }
+.modelador-diag-img {
+  max-width: 100%;
+  max-height: 68vh;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+/* The application frame keeps a fixed size: the content of the active tab
+   scrolls inside it, so no result (coefficients, R code) is ever clipped. */
+.tab-pane {
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 1rem;
+}
+/* The fill layout stretches the cards of a tab to the height of the pane and
+   squeezes them to nothing when the content does not fit. Here every block
+   keeps its natural height and the pane scrolls instead of clipping. */
+.tab-pane > *,
+.tab-pane .bslib-card {
+  flex: 0 0 auto !important;
+  height: auto !important;
+}
+/* Shiny renders its outputs with `display: contents`, which would make their
+   content flex items of the pane: they are blocks again. */
+.tab-pane .shiny-html-output {
+  display: block !important;
+}
+
+/* In the builder tabs the results follow the builder in the normal flow, so
+   the coefficients and the R code keep their natural height. */
+.modelador-results {
+  height: auto;
+  overflow: visible;
+}
+
+/* Wide tables scroll inside their own box instead of widening the page. */
+.modelador-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}

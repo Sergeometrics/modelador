@@ -1,0 +1,6 @@
+importFrom(rlang,.data)
+export(modelador)
+export(modelador_module)
+export(modelador_module_server)
+export(modelador_read_file)
+export(modelador_transform_catalogue)
